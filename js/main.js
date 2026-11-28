@@ -41,6 +41,8 @@ function openModal(id) {
   modal.classList.add('is-open');
   document.body.style.overflow = 'hidden';
   modal.querySelector('.modal-close').focus();
+  const wrap = modal.querySelector('.modal-img-wrap');
+  if (wrap && wrap._carouselGoTo) wrap._carouselGoTo(0);
 }
 
 function closeModal(modal) {
@@ -69,4 +71,29 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
     document.querySelectorAll('.modal.is-open').forEach(closeModal);
   }
+});
+
+// ── Carousels ────────────────────────────────────────────
+document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
+  const imgs = wrap.querySelectorAll('.carousel-img');
+  const dots = wrap.querySelectorAll('.carousel-dot');
+  const prevBtn = wrap.querySelector('.carousel-prev');
+  const nextBtn = wrap.querySelector('.carousel-next');
+  if (imgs.length <= 1) return;
+
+  let idx = 0;
+
+  function goTo(n) {
+    imgs[idx].classList.remove('active');
+    dots[idx].classList.remove('active');
+    idx = (n + imgs.length) % imgs.length;
+    imgs[idx].classList.add('active');
+    dots[idx].classList.add('active');
+  }
+
+  prevBtn.addEventListener('click', e => { e.stopPropagation(); goTo(idx - 1); });
+  nextBtn.addEventListener('click', e => { e.stopPropagation(); goTo(idx + 1); });
+  dots.forEach((dot, i) => dot.addEventListener('click', e => { e.stopPropagation(); goTo(i); }));
+
+  wrap._carouselGoTo = goTo;
 });
