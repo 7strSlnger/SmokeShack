@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" rx="5" fill="#111111"/>
   <defs>
-    <linearGradient id="fl" x1="0.5" y1="1" x2="0.5" y2="0">
-      <stop offset="0%" stop-color="#cc0000"/>
-      <stop offset="55%" stop-color="#ff3300"/>
-      <stop offset="100%" stop-color="#ff9900"/>
+    <linearGradient id="fl-outer" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#cc1100"/>
+      <stop offset="100%" stop-color="#dd2200"/>
+    </linearGradient>
+    <linearGradient id="fl-inner" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#ff7700"/>
+      <stop offset="100%" stop-color="#ffcc00"/>
     </linearGradient>
   </defs>
-  <path d="M17 5C22 8 25 14 22 20C21 24 19 28 16 28C13 28 10 24 10 20C8 14 11 8 17 5Z" fill="url(#fl)"/>
+  <!-- Outer flame (red) -->
+  <path d="M16 4C21 7 24 13 21 19C20 23 18 28 15 28C12 28 9 23 10 19C8 13 11 7 16 4Z" fill="url(#fl-outer)"/>
+  <!-- Inner flame (orange/amber) -->
+  <path d="M15 10C18 13 20 17 18 21C17 24 15 27 14 27C13 27 11 24 12 21C11 17 12 13 15 10Z" fill="url(#fl-inner)"/>
 </svg>
