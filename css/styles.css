@@ -60,6 +60,7 @@ address { font-style: normal; }
 
 /* Hero logo */
 .hero-logo-wrap {
+  overflow: hidden;
   margin-bottom: 24px;
 }
 .hero-logo {
@@ -67,6 +68,8 @@ address { font-style: normal; }
   height: auto;
   display: block;
   filter: invert(1) hue-rotate(180deg);
+  margin-top: -72px;
+  margin-bottom: -38px;
 }
 .nav-links {
   list-style: none;
@@ -175,7 +178,7 @@ address { font-style: normal; }
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 16px;
+  margin-bottom: 6px;
 }
 
 .hero-sub {
