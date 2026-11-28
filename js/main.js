@@ -1,0 +1,72 @@
+const nav = document.getElementById('nav');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+
+// Scrolled nav state
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+// Mobile menu
+navToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  navToggle.classList.toggle('open', open);
+  navToggle.setAttribute('aria-expanded', open);
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// Fade-in cards on scroll
+const cards = document.querySelectorAll('.location-card');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 100);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+cards.forEach(card => observer.observe(card));
+
+// ── Modals ──────────────────────────────────────────────
+function openModal(id) {
+  const modal = document.getElementById(id);
+  if (!modal) return;
+  modal.classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+  modal.querySelector('.modal-close').focus();
+}
+
+function closeModal(modal) {
+  modal.classList.remove('is-open');
+  document.body.style.overflow = '';
+}
+
+// Open on card click / Enter key
+cards.forEach(card => {
+  const modalId = card.dataset.modal;
+  if (!modalId) return;
+
+  card.addEventListener('click', () => openModal(modalId));
+  card.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(modalId); }
+  });
+});
+
+// Close on button, backdrop, or Escape
+document.querySelectorAll('.modal').forEach(modal => {
+  modal.querySelector('.modal-close').addEventListener('click', () => closeModal(modal));
+  modal.querySelector('.modal-backdrop').addEventListener('click', () => closeModal(modal));
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal.is-open').forEach(closeModal);
+  }
+});

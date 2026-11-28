@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoke Shack | Oregon Locations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="smoke-bg"></div>
+  <canvas id="smoke-canvas"></canvas>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">SMOKE SHACK</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#locations">Locations / Hours</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Portland Metro Area</p>
+      <div class="hero-logo-wrap">
+        <img src="images/logo.png" alt="Smoke Shack" class="hero-logo">
+      </div>
+      <a href="#locations" class="btn-primary">Find a Location</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll__line"></div>
+    </div>
+  </section>
+
+  <!-- Locations -->
+  <section class="locations" id="locations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Stores</span>
+        <h2 class="section-title">THREE LOCATIONS</h2>
+      </div>
+
+      <div class="locations-grid">
+
+        <!-- Beaverton -->
+        <article class="location-card" data-modal="modal-beaverton" role="button" tabindex="0">
+          <div class="location-card__number">01</div>
+          <div class="location-card__content">
+            <h3 class="location-card__name">Beaverton</h3>
+            <address class="location-card__address">
+              10020 SW Beaverton Hillsdale Hwy<br>
+              Beaverton, OR 97005
+            </address>
+            <span class="location-card__phone">(503) 605-1673</span>
+            <div class="location-card__hours">
+              <span class="hours-label">Hours</span>
+              <ul class="hours-list">
+                <li><span>Mon – Sun</span><span>9:00 AM – 10:00 PM</span></li>
+              </ul>
+            </div>
+          </div>
+          <span class="location-card__cta">View Location &rarr;</span>
+        </article>
+
+        <!-- Tigard -->
+        <article class="location-card" data-modal="modal-tigard" role="button" tabindex="0">
+          <div class="location-card__number">02</div>
+          <div class="location-card__content">
+            <h3 class="location-card__name">Tigard</h3>
+            <address class="location-card__address">
+              10075 SW Barbur Blvd, Suite 3<br>
+              Portland, OR 97219
+            </address>
+            <span class="location-card__phone">(503) 954-2463</span>
+            <div class="location-card__hours">
+              <span class="hours-label">Hours</span>
+              <ul class="hours-list">
+                <li><span>Mon – Sat</span><span>10:00 AM – 9:00 PM</span></li>
+                <li><span>Sunday</span><span>10:00 AM – 8:00 PM</span></li>
+              </ul>
+            </div>
+          </div>
+          <span class="location-card__cta">View Location &rarr;</span>
+        </article>
+
+        <!-- Washington Square -->
+        <article class="location-card" data-modal="modal-washington" role="button" tabindex="0">
+          <div class="location-card__number">03</div>
+          <div class="location-card__content">
+            <h3 class="location-card__name">Washington Square</h3>
+            <address class="location-card__address">
+              8860 SW Hall Blvd<br>
+              Portland, OR 97223
+            </address>
+            <span class="location-card__phone">(971) 238-2848</span>
+            <div class="location-card__hours">
+              <span class="hours-label">Hours</span>
+              <ul class="hours-list">
+                <li><span>Mon – Thu</span><span>9:00 AM – 10:00 PM</span></li>
+                <li><span>Fri – Sat</span><span>9:00 AM – 12:00 AM</span></li>
+                <li><span>Sunday</span><span>9:00 AM – 10:00 PM</span></li>
+              </ul>
+            </div>
+          </div>
+          <span class="location-card__cta">View Location &rarr;</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">SMOKE SHACK</p>
+      <p class="footer-copy">&copy; 2026 Smoke Shack. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ── Modals ─────────────────────────────────────────── -->
+
+  <!-- Beaverton Modal -->
+  <div class="modal" id="modal-beaverton" role="dialog" aria-modal="true" aria-label="Beaverton location">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-img-wrap">
+        <img src="images/beaverton.jpg" alt="Beaverton Smoke Shack exterior" class="modal-img">
+        <div class="modal-img-label">Beaverton</div>
+      </div>
+      <div class="modal-body">
+        <span class="modal-number">01</span>
+        <h2 class="modal-title">Beaverton</h2>
+        <address class="modal-address">
+          10020 SW Beaverton Hillsdale Hwy<br>
+          Beaverton, OR 97005
+        </address>
+        <a href="tel:5036051673" class="modal-phone">(503) 605-1673</a>
+        <div class="modal-hours">
+          <span class="hours-label">Hours</span>
+          <ul class="hours-list">
+            <li><span>Mon – Sun</span><span>9:00 AM – 10:00 PM</span></li>
+          </ul>
+        </div>
+        <a
+          href="https://maps.google.com/?q=10020+SW+Beaverton+Hillsdale+Hwy,+Beaverton,+OR+97005"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+        >Get Directions &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tigard Modal -->
+  <div class="modal" id="modal-tigard" role="dialog" aria-modal="true" aria-label="Tigard location">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-img-wrap">
+        <img src="images/tigard.jpg" alt="Tigard Smoke Shack exterior" class="modal-img">
+        <div class="modal-img-label">Tigard</div>
+      </div>
+      <div class="modal-body">
+        <span class="modal-number">02</span>
+        <h2 class="modal-title">Tigard</h2>
+        <address class="modal-address">
+          10075 SW Barbur Blvd, Suite 3<br>
+          Portland, OR 97219
+        </address>
+        <a href="tel:5039542463" class="modal-phone">(503) 954-2463</a>
+        <div class="modal-hours">
+          <span class="hours-label">Hours</span>
+          <ul class="hours-list">
+            <li><span>Mon – Sat</span><span>10:00 AM – 9:00 PM</span></li>
+            <li><span>Sunday</span><span>10:00 AM – 8:00 PM</span></li>
+          </ul>
+        </div>
+        <a
+          href="https://maps.google.com/?q=10075+SW+Barbur+Blvd+%233,+Portland,+OR+97219"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+        >Get Directions &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Washington Square Modal -->
+  <div class="modal" id="modal-washington" role="dialog" aria-modal="true" aria-label="Washington Square location">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-img-wrap">
+        <img src="images/washington-square.jpg" alt="Washington Square Smoke Shack exterior" class="modal-img">
+        <div class="modal-img-label">Washington Square</div>
+      </div>
+      <div class="modal-body">
+        <span class="modal-number">03</span>
+        <h2 class="modal-title">Washington Square</h2>
+        <address class="modal-address">
+          8860 SW Hall Blvd<br>
+          Portland, OR 97223
+        </address>
+        <a href="tel:9712382848" class="modal-phone">(971) 238-2848</a>
+        <div class="modal-hours">
+          <span class="hours-label">Hours</span>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>9:00 AM – 10:00 PM</span></li>
+            <li><span>Fri – Sat</span><span>9:00 AM – 12:00 AM</span></li>
+            <li><span>Sunday</span><span>9:00 AM – 10:00 PM</span></li>
+          </ul>
+        </div>
+        <a
+          href="https://maps.google.com/?q=8860+SW+Hall+Blvd,+Portland,+OR+97223"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+        >Get Directions &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/smoke.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
