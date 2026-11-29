@@ -1,5 +1,6 @@
 .playwright-mcp/
 .claude/
 screenshot-*.png
+preview-*.png
 images/beaverton-maps.png
 images/workspaceartifactsimagine_*.png
