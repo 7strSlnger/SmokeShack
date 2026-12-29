@@ -97,3 +97,46 @@ document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
 
   wrap._carouselGoTo = goTo;
 });
+
+// ── Open / Closed status badges ──────────────────────────
+const STORE_HOURS = {
+  'modal-beaverton': [
+    { days: [0,1,2,3,4,5,6], open: 9*60,  close: 22*60 }
+  ],
+  'modal-tigard': [
+    { days: [1,2,3,4,5,6],   open: 10*60, close: 21*60 },
+    { days: [0],              open: 10*60, close: 20*60 }
+  ],
+  'modal-washington': [
+    { days: [1,2,3,4],       open: 9*60,  close: 22*60 },
+    { days: [5,6],           open: 9*60,  close: 24*60 },
+    { days: [0],             open: 9*60,  close: 22*60 }
+  ]
+};
+
+function checkOpen(modalId) {
+  const now  = new Date();
+  const day  = now.getDay();
+  const mins = now.getHours() * 60 + now.getMinutes();
+  for (const slot of (STORE_HOURS[modalId] || [])) {
+    if (slot.days.includes(day)) return mins >= slot.open && mins < slot.close;
+  }
+  return false;
+}
+
+function makeBadge(open) {
+  const el = document.createElement('span');
+  el.className = 'status-badge status-badge--' + (open ? 'open' : 'closed');
+  el.textContent = open ? 'Open Now' : 'Closed';
+  return el;
+}
+
+document.querySelectorAll('.location-card[data-modal]').forEach(card => {
+  const open = checkOpen(card.dataset.modal);
+  card.querySelector('.location-card__name').after(makeBadge(open));
+});
+
+document.querySelectorAll('.modal[id]').forEach(modal => {
+  const open = checkOpen(modal.id);
+  modal.querySelector('.modal-title').after(makeBadge(open));
+});
