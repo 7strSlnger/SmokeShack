@@ -723,6 +723,9 @@ address { font-style: normal; }
 }
 
 @media (max-width: 540px) {
+  .age-gate__inner { padding: 24px 20px; }
+  .age-gate__logo  { width: 100px; margin-bottom: 20px; }
+  .age-gate__message { margin-bottom: 28px; }
   .products-grid { grid-template-columns: repeat(2, 1fr); }
   .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   [data-modal="modal-washington"] {
@@ -742,6 +745,8 @@ address { font-style: normal; }
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   animation: gate-in 0.5s ease;
 }
 @keyframes gate-in {

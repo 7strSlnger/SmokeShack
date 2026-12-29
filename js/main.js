@@ -102,11 +102,7 @@ document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
 (function () {
   const gate = document.getElementById('ageGate');
   if (!gate) return;
-  document.body.style.overflow = 'hidden';
-  document.getElementById('ageGateYes').focus();
-
   document.getElementById('ageGateYes').addEventListener('click', () => {
-    document.body.style.overflow = '';
     gate.classList.add('fade-out');
     setTimeout(() => { gate.style.display = 'none'; }, 650);
   });
