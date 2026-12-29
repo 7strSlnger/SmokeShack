@@ -14,7 +14,7 @@
   <meta property="og:description" content="Smoke Shack Smoke Shop — Vapes, Tobacco, Glass &amp; Kratom. Three locations in the Portland Metro Area: Beaverton, Tigard, and Washington Square.">
   <meta property="og:image" content="https://smokeshack.elderwynllc.com/images/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="css/styles.css?v=10">
+  <link rel="stylesheet" href="css/styles.css?v=11">
   <style>
     [data-modal="modal-beaverton"] {
       background-image: url('images/beaverton/beaverton-portrait.jpg');
@@ -39,6 +39,7 @@
   <nav class="nav" id="nav">
     <a href="#hero" class="nav-logo">SMOKE SHACK</a>
     <ul class="nav-links" id="navLinks">
+      <li><a href="#products">Products</a></li>
       <li><a href="#locations">Locations / Hours</a></li>
     </ul>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
@@ -60,6 +61,89 @@
     <div class="hero-scroll">
       <span>Scroll</span>
       <div class="hero-scroll__line"></div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Carry</span>
+        <h2 class="section-title">OUR PRODUCTS</h2>
+      </div>
+      <div class="products-grid">
+
+        <!-- Vapes -->
+        <div class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="19" y="20" width="10" height="22" rx="5"/>
+              <circle cx="20" cy="14" r="2.5" fill="currentColor" stroke="none" opacity="0.7"/>
+              <circle cx="24" cy="10" r="2.5" fill="currentColor" stroke="none" opacity="0.5"/>
+              <circle cx="28" cy="14" r="2.5" fill="currentColor" stroke="none" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3 class="product-card__name">Vapes</h3>
+          <p class="product-card__desc">Disposables, pods &amp; mods from top brands</p>
+        </div>
+
+        <!-- Glass -->
+        <div class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="30" r="7"/>
+              <path d="M18 27 Q30 18 38 22"/>
+              <line x1="38" y1="22" x2="45" y2="17"/>
+            </svg>
+          </div>
+          <h3 class="product-card__name">Glass</h3>
+          <p class="product-card__desc">Hand pipes, water pipes &amp; rigs</p>
+        </div>
+
+        <!-- Kratom -->
+        <div class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 42C20 36 10 28 12 18C14 10 20 6 24 6C28 6 34 10 36 18C38 28 28 36 24 42Z"/>
+              <line x1="24" y1="42" x2="24" y2="6"/>
+              <line x1="24" y1="20" x2="17" y2="14"/>
+              <line x1="24" y1="27" x2="31" y2="21"/>
+              <line x1="24" y1="34" x2="17" y2="28"/>
+            </svg>
+          </div>
+          <h3 class="product-card__name">Kratom</h3>
+          <p class="product-card__desc">Powders, capsules &amp; extracts</p>
+        </div>
+
+        <!-- Tobacco & Cigars -->
+        <div class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 28 Q6 20 11 20 L37 20 Q44 22 44 28 Q44 34 37 34 L11 34 Q6 34 6 28Z"/>
+              <line x1="34" y1="20" x2="34" y2="34"/>
+              <path d="M44 24 C47 22 46 18 44 17"/>
+              <path d="M44 28 C48 26 48 22 45 20"/>
+            </svg>
+          </div>
+          <h3 class="product-card__name">Tobacco &amp; Cigars</h3>
+          <p class="product-card__desc">Cigarettes, hookah, cigars &amp; loose leaf</p>
+        </div>
+
+        <!-- Accessories -->
+        <div class="product-card">
+          <div class="product-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="14" y="28" width="20" height="14" rx="3"/>
+              <path d="M14 28 L34 28"/>
+              <ellipse cx="24" cy="28" rx="5" ry="2"/>
+              <path d="M24 28C24 28 19 22 21 15C22 11 27 13 24 17C23 13 30 9 31 15C32 21 28 28 24 28Z"/>
+            </svg>
+          </div>
+          <h3 class="product-card__name">Accessories</h3>
+          <p class="product-card__desc">Lighters, papers, grinders &amp; more</p>
+        </div>
+
+      </div>
     </div>
   </section>
 

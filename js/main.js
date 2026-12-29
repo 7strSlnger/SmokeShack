@@ -98,6 +98,18 @@ document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
   wrap._carouselGoTo = goTo;
 });
 
+// Fade-in product cards on scroll
+const productCards = document.querySelectorAll('.product-card');
+const productObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      productObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+productCards.forEach(card => productObserver.observe(card));
+
 // ── Open / Closed status badges ──────────────────────────
 const STORE_HOURS = {
   'modal-beaverton': [
