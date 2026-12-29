@@ -98,6 +98,10 @@ document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
   wrap._carouselGoTo = goTo;
 });
 
+// Dynamic copyright year
+const yearEl = document.getElementById('copyright-year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
 // ── Age Gate ─────────────────────────────────────────────
 (function () {
   const gate = document.getElementById('ageGate');
