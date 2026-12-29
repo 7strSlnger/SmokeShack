@@ -106,7 +106,10 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 (function () {
   const gate = document.getElementById('ageGate');
   if (!gate) return;
+  if (sessionStorage.getItem('ageVerified')) { gate.style.display = 'none'; return; }
+
   document.getElementById('ageGateYes').addEventListener('click', () => {
+    sessionStorage.setItem('ageVerified', '1');
     gate.classList.add('fade-out');
     setTimeout(() => { gate.style.display = 'none'; }, 650);
   });
