@@ -725,6 +725,12 @@ address { font-style: normal; }
 @media (max-width: 540px) {
   .products-grid { grid-template-columns: repeat(2, 1fr); }
   .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  [data-modal="modal-washington"] {
+    background-image: url('../images/washington-square/washington-square-portrait.jpg');
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
 }
 
 /* ─── Age Gate ───────────────────────────────────────── */
