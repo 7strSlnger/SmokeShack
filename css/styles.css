@@ -722,18 +722,21 @@ address { font-style: normal; }
   .products-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
 }
 
-@media (max-width: 540px) {
-  .age-gate__inner { padding: 24px 20px; }
-  .age-gate__logo  { width: 100px; margin-bottom: 20px; }
-  .age-gate__message { margin-bottom: 28px; }
-  .products-grid { grid-template-columns: repeat(2, 1fr); }
-  .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 768px) {
   [data-modal="modal-washington"] {
     background-image: url('../images/washington-square/washington-square-portrait.jpg');
     background-size: auto 100%;
     background-repeat: no-repeat;
     background-position: center center;
   }
+}
+
+@media (max-width: 540px) {
+  .age-gate__inner { padding: 24px 20px; }
+  .age-gate__logo  { width: 100px; margin-bottom: 20px; }
+  .age-gate__message { margin-bottom: 28px; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* ─── Age Gate ───────────────────────────────────────── */
