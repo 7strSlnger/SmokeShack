@@ -344,9 +344,10 @@ address { font-style: normal; }
   background-position: center center;
 }
 [data-modal="modal-washington"] {
-  background-image: url('../images/washington-square/washington-square.jpg');
-  background-size: cover;
-  background-position: center;
+  background-image: url('../images/washington-square/washington-square-portrait.jpg');
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+  background-position: center center;
 }
 
 .location-card__number {
@@ -720,15 +721,6 @@ address { font-style: normal; }
   .products  { padding: 80px 0; }
   .section-header { margin-bottom: 40px; }
   .products-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
-}
-
-@media (max-width: 768px) {
-  [data-modal="modal-washington"] {
-    background-image: url('../images/washington-square/washington-square-portrait.jpg');
-    background-size: auto 100%;
-    background-repeat: no-repeat;
-    background-position: center center;
-  }
 }
 
 @media (max-width: 540px) {
