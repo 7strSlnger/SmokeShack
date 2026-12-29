@@ -14,7 +14,7 @@
   <meta property="og:description" content="Smoke Shack Smoke Shop — Vapes, Tobacco, Glass &amp; Kratom. Three locations in the Portland Metro Area: Beaverton, Tigard, and Washington Square.">
   <meta property="og:image" content="https://smokeshack.elderwynllc.com/images/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="css/styles.css?v=11">
+  <link rel="stylesheet" href="css/styles.css?v=12">
   <style>
     [data-modal="modal-beaverton"] {
       background-image: url('images/beaverton/beaverton-portrait.jpg');
@@ -393,6 +393,20 @@
     </div>
   </div>
 
+  <!-- Age Gate -->
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageGateTitle">
+    <div class="age-gate__inner">
+      <img src="images/logo.png" alt="Smoke Shack" class="age-gate__logo">
+      <p class="age-gate__eyebrow">Age Verification Required</p>
+      <h2 class="age-gate__title" id="ageGateTitle">ARE YOU 21+?</h2>
+      <p class="age-gate__message">You must be 21 years of age or older to enter this site.</p>
+      <div class="age-gate__actions">
+        <button class="btn-primary age-gate__yes" id="ageGateYes">Yes, I'm 21+</button>
+        <button class="age-gate__no" id="ageGateNo">No, I'm Under 21</button>
+      </div>
+      <p class="age-gate__disclaimer">By entering you confirm you are of legal smoking age in your jurisdiction.</p>
+    </div>
+  </div>
   <script src="js/smoke.js"></script>
   <script src="js/main.js"></script>
 </body>

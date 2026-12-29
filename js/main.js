@@ -98,6 +98,24 @@ document.querySelectorAll('.modal-img-wrap').forEach(wrap => {
   wrap._carouselGoTo = goTo;
 });
 
+// ── Age Gate ─────────────────────────────────────────────
+(function () {
+  const gate = document.getElementById('ageGate');
+  if (!gate) return;
+  document.body.style.overflow = 'hidden';
+  document.getElementById('ageGateYes').focus();
+
+  document.getElementById('ageGateYes').addEventListener('click', () => {
+    document.body.style.overflow = '';
+    gate.classList.add('fade-out');
+    setTimeout(() => { gate.style.display = 'none'; }, 650);
+  });
+
+  document.getElementById('ageGateNo').addEventListener('click', () => {
+    window.location.replace('https://www.google.com');
+  });
+})();
+
 // Fade-in product cards on scroll
 const productCards = document.querySelectorAll('.product-card');
 const productObserver = new IntersectionObserver((entries) => {
